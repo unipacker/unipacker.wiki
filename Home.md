@@ -4,7 +4,7 @@ Usage
 When Un{i}packer starts, the user is prompted with a file selection dialogue. Here,
 the 10 last loaded samples are listed, including the packer name we
 identified the last time the file was opened. When selecting to open a
-new file, please be aware that at the moment, only supports Windows PE32
+new file, please be aware that at the moment, Un{i}packer only supports Windows PE32
 executables and will reject ELF files.
 
 After loading the binary, you will be presented with a shell, where
