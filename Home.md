@@ -18,9 +18,9 @@ Sample analysis
 ===============
 
 At this point, Un{i}packer will have identified the packer that was used
-to obfuscate this binary, if it is one of the supported ones (see more
-details on supported unpackers in Table 2). The `aaa` command will show
-you general information over four categories:
+to obfuscate this binary, if it is one of the supported ones ([UPX](https://github.com/upx/upx),
+[ASPack](http://www.aspack.com/), [PEtite](https://www.un4seen.com/petite/) and 
+[FSG](https://www.aldeid.com/wiki/Category:Digital-Forensics/Computer-Forensics/Anti-Reverse-Engineering/Packers/FSG)). The `aaa` command will show you general information over four categories:
 
 -   **File analysis**: What are the YARA matches found by our rules
     collection (located in `malwrsig.yar`) and which unpacker has been
