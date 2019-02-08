@@ -1,3 +1,6 @@
+Usage
+=====
+
 When Un{i}packer starts, the user is prompted with a file selection dialogue. Here,
 the 10 last loaded samples are listed, including the packer name we
 identified the last time the file was opened. When selecting to open a
